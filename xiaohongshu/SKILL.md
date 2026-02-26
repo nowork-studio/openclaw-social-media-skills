@@ -13,7 +13,7 @@ If you haven't installed `md2red` yet, clone it into the `xiaohongshu` folder (p
 
 ```bash
 cd /path/to/xiaohongshu
-git clone https://github.com/ununununium/md2red
+git clone https://github.com/nowork-studio/md2red
 cd md2red
 pip install -r requirements.txt
 ```
@@ -22,7 +22,7 @@ pip install -r requirements.txt
 
 Configure these before first use:
 
-- **md2red script path:** path to your `md2red.py` install (see [md2red](https://github.com/ununununium/md2red))
+- **md2red script path:** path to your `md2red.py` install (see [md2red](https://github.com/nowork-studio/md2red))
 - **Browser:** `profile=openclaw` only — already logged in. **Never use Chrome relay** (CDP disconnects on Xiaohongshu page navigation)
 - **Content plan:** a markdown file in your workspace (e.g. `xiaohongshu-content-plan.md`)
 - **Account profile ID:** your Xiaohongshu profile ID (visible in profile URL)
