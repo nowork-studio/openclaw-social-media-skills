@@ -16,7 +16,7 @@ Post, reply, follow, and engage on X (Twitter). Designed for consistent voice an
 
 ### [`xiaohongshu`](./xiaohongshu/SKILL.md)
 
-Post image-based 图文笔记 to 小红书 (Xiaohongshu / RedNote) using [md2red](https://github.com/your-org/md2red) to convert markdown to images. Also covers 互动维护 (notifications, replies, follow-backs) and stats reporting.
+Post image-based 图文笔记 to 小红书 (Xiaohongshu / RedNote) using [md2red](https://github.com/nowork-studio/md2red) to convert markdown to images. Also covers 互动维护 (notifications, replies, follow-backs) and stats reporting.
 
 **Features:**
 - Full end-to-end posting workflow (markdown → images → upload → publish)
@@ -39,7 +39,7 @@ Then configure per-skill setup (account handles, file paths, content plan) as de
 ## Requirements
 
 - [OpenClaw](https://openclaw.ai) with browser tool (`profile=openclaw`)
-- For xiaohongshu: [md2red](https://github.com/your-org/md2red) installed locally
+- For xiaohongshu: [md2red](https://github.com/nowork-studio/md2red) installed locally
 
 ## License
 
