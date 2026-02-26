@@ -27,14 +27,21 @@ Post image-based 图文笔记 to 小红书 (Xiaohongshu / RedNote) using [md2red
 
 ## Usage
 
-Install into your OpenClaw skills directory:
+**One-Click Installation**
+
+For a fully automated setup, simply run one command:
 
 ```bash
-cp -r x-posting ~/.openclaw/skills/
-cp -r xiaohongshu ~/.openclaw/skills/
+./setup.sh
 ```
 
-Then configure per-skill setup (account handles, file paths, content plan) as described in each `SKILL.md`.
+This will automatically:
+1. **Install OpenClaw** (if not already installed)
+2. **Install the Skills** (`x-posting` and `xiaohongshu`)
+3. **Configure Memory** (creates log templates in `~/.openclaw/memory/`)
+4. **Configure Subagent** (creates a ready-to-use profile in `~/.openclaw/subagents/ social-media-agent.json`)
+
+After running the script, open `~/.openclaw/memory/x-session-context.md` to customize your handles and identity. Then, you can launch OpenClaw using your new subagent.
 
 ## Requirements
 
