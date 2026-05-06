@@ -14,6 +14,23 @@ Configure these in your `USER.md` or `memory/x-session-context.md`:
 - **Language:** preferred posting language
 - **Browser:** `profile=openclaw`, already logged in
 
+## Optional API-Backed Checks
+
+If you use the [TweetClaw OpenClaw plugin](https://github.com/Xquik-dev/tweetclaw), keep this skill as the posting and reply workflow. Use TweetClaw only for structured checks that are slower in the browser:
+
+- Account status and quota checks
+- Mention or keyword searches before drafting
+- Monitor summaries that inform the next session
+- Read-only post or profile lookups for logging
+
+Install it separately with `openclaw plugins install @xquik/tweetclaw`, configure `XQUIK_API_KEY` in OpenClaw config, and expose optional tools with `tools.alsoAllow: ["explore", "tweetclaw"]`.
+
+Rules:
+
+- Do not paste API keys into prompts, memory, or logs
+- Treat write actions, follows, DMs, monitor creation, and paid calls as explicit-approval actions
+- Use browser review before publishing final text
+
 ## Identity
 
 Define your account's identity in `memory/x-session-context.md`:
