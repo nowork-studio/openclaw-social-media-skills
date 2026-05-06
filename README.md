@@ -12,6 +12,7 @@ Post, reply, follow, and engage on X (Twitter). Designed for consistent voice an
 - Session startup checklist (log review → notifications → engagement)
 - Voice & tone guide (practitioner, not promoter)
 - Product/project mention guidelines (organic, never as CTA)
+- Optional TweetClaw integration for API-backed account checks, mention search, and monitoring
 - Persistent session logging in `memory/x-post-log.md`
 
 ### [`xiaohongshu`](./xiaohongshu/SKILL.md)
